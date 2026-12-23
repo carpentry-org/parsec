@@ -3,7 +3,7 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 the project follows [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## [0.6.4]
 
 ### Fixed
 - When all alternatives fail, the error is reported where the furthest one
